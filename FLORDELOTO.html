@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Flor de Loto</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f8ff;
+    }
+    svg {
+      width: 400px;
+      height: 400px;
+    }
+    .petalo {
+      fill: pink;
+      stroke: purple;
+      stroke-width: 2;
+      opacity: 0.8;
+    }
+    .centro {
+      fill: gold;
+      stroke: orange;
+      stroke-width: 2;
+    }
+  </style>
+</head>
+<body>
+  <svg viewBox="0 0 200 200">
+    <!-- Pétalos -->
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(0,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(45,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(90,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(135,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(180,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(225,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(270,100,100)" />
+    <ellipse class="petalo" cx="100" cy="40" rx="20" ry="40" transform="rotate(315,100,100)" />
+    
+    <!-- Centro -->
+    <circle class="centro" cx="100" cy="100" r="15" />
+  </svg>
+</body>
+</html>
